@@ -42,6 +42,7 @@ net request-block3-forward classicladder.0.in-26
 net spindle-direction-switch classicladder.0.in-27
 net spindle-manual-start classicladder.0.in-28
 net spindle-at-freq classicladder.0.in-30
+net gear-ok classicladder.0.in-31
 
 net spindle-enable classicladder.0.out-00
 net spindle-cw classicladder.0.out-01

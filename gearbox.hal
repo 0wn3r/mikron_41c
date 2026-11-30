@@ -31,6 +31,7 @@ net spindle-cw mikron-gearbox.run-forward
 net spindle-ccw mikron-gearbox.run-reverse
 net vfd-at-freq mikron-gearbox.vfd-at-speed
 net spindle-at-freq mikron-gearbox.at-speed
+net gear-ok mikron-gearbox.gear-ok
 net spindle-vfd-freq mikron-gearbox.vfd-freq
 
 # VFD maximum frequency
