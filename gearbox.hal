@@ -33,9 +33,12 @@ net spindle-at-freq mikron-gearbox.at-speed
 net spindle-vfd-freq mikron-gearbox.vfd-freq
 
 # VFD maximum frequency
-setp mikron-gearbox.max-freq 60
-# at-speed ramp model: max-freq / VFD acceleration and deceleration time (3 s)
-setp mikron-gearbox.accel-rate 20
-setp mikron-gearbox.decel-rate 20
+# no field weakening: all gears including the top one stay at or below 50 Hz (40..4000 rpm)
+# (VFD maximum frequency 50 Hz, AI1 0..10 V = 0..50 Hz)
+setp mikron-gearbox.max-freq 50
+setp mikron-gearbox.shift-freq 50
+# at-speed ramp model: VFD maximum frequency / acceleration and deceleration time (50 Hz / 3 s)
+setp mikron-gearbox.accel-rate 16.7
+setp mikron-gearbox.decel-rate 16.7
 # setp mikron-gearbox.hold-freq 45
 # setp mikron-gearbox.twitch-freq 10
