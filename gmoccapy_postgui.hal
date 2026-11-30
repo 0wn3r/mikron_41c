@@ -63,6 +63,7 @@ net temperature-monitoring gmoccapy.messages.temperature-monitoring
 
 # --- GEARBOX TIMEOUT ---
 net gearbox-timeout gmoccapy.messages.gearbox-timeout
+net spindle-at-speed-timeout gmoccapy.messages.spindle-at-speed-timeout
 
 # --- FEED DRIVE CURRENT LIMIT I2XT ---
 net feed-drive-current-limit gmoccapy.messages.feed-drive-current-limit

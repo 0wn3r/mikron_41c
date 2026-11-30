@@ -45,6 +45,7 @@ net temperature-monitoring motion.err-temperature-monitoring <= hm2_7i92.0.7i77.
 
 # --- GEARBOX TIMEOUT ---
 net gearbox-timeout motion.err-gearbox-timeout
+net spindle-at-speed-timeout motion.err-spindle-at-speed-timeout
 
 # --- SPEED MONITORING ---
 net speed-monitoring <= hm2_7i92.0.7i77.0.0.input-06
@@ -99,8 +100,10 @@ net spindle-speed-range-first => hm2_7i92.0.7i77.0.0.output-04
 net spindle-speed-range-second => hm2_7i92.0.7i77.0.0.output-05
 
 # --- SPINDLE VFD ---
-# VFD relay "fault" (DO damaged, not used; at-speed from the ramp model in mikron-gearbox)
+# VFD relay "fault" -> input-26
 net vfd-fault   <= hm2_7i92.0.7i77.0.0.input-26 => spindle.0.amp-fault-in
+# VFD DO "frequency reached" -> interface relay -> +24 V on input-25 (high = reached)
+net vfd-at-freq <= hm2_7i92.0.7i77.0.0.input-25
 
 # --- TOOL CHANGE PRAPARATION ---
 net tool-change-preparation => hm2_7i92.0.7i77.0.0.output-09

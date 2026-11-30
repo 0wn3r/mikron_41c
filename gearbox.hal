@@ -25,10 +25,11 @@ net spindle-speed-in-abs spindle.0.speed-out-abs mikron-gearbox.spindle-speed-in
 net spindle-speed-out-rps spindle.0.speed-in mikron-gearbox.spindle-speed-out-rps
 net spindle-speed-out mikron-gearbox.spindle-speed-out
 
-# VFD (stepless speed inside each gear, 40..4800 rpm)
+# VFD (stepless speed inside each gear, 40..4000 rpm)
 net spindle-twitch mikron-gearbox.twitch
 net spindle-cw mikron-gearbox.run-forward
 net spindle-ccw mikron-gearbox.run-reverse
+net vfd-at-freq mikron-gearbox.vfd-at-speed
 net spindle-at-freq mikron-gearbox.at-speed
 net spindle-vfd-freq mikron-gearbox.vfd-freq
 
@@ -37,8 +38,9 @@ net spindle-vfd-freq mikron-gearbox.vfd-freq
 # (VFD maximum frequency 50 Hz, AI1 0..10 V = 0..50 Hz)
 setp mikron-gearbox.max-freq 50
 setp mikron-gearbox.shift-freq 50
-# at-speed ramp model: VFD maximum frequency / acceleration and deceleration time (50 Hz / 3 s)
-setp mikron-gearbox.accel-rate 16.7
-setp mikron-gearbox.decel-rate 16.7
-# setp mikron-gearbox.hold-freq 45
+# at-speed from the VFD "frequency reached" output; fault if not reached in time
+net spindle-at-speed-timeout mikron-gearbox.at-speed-fault
+# setp mikron-gearbox.at-speed-delay 0.5
+# setp mikron-gearbox.at-speed-timeout 10
+# setp mikron-gearbox.hold-freq 40
 # setp mikron-gearbox.twitch-freq 10
