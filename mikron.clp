@@ -66,7 +66,7 @@ _FILE-symbols.csv
 %Q16,TOOL_BDON,
 %Q17,SPND_MCW,
 %Q18,SPND_MCCW,
-%Q19,SPND_N_S,Spindle on, not at speed: feed inhibit
+%Q19,SPND_N_S,Spindle on
 %Q20,TWITCH,Gear-mesh twitch to gearbox comp
 %B0,SPND_ON_B,Buffered spindle on relay
 %B1,%B1,
@@ -125,7 +125,7 @@ _FILE-symbols.csv
 %B54,WANT_R1,Wanted speed range 1 (delta)
 %B55,WANT_R2,Wanted speed range 2 (YY)
 %B56,RNG_MATCH,Range contactors match wanted
-%B57,RANGE_OK,Range settled 0.2 s, run allowed
+%B57,RANGE_OK,Range settled 0.2 s
 %B58,DRV_ACT,Drive may be on: run TOF (TM11) or E16
 %B59,RUN_CW_R,Spindle run request CW
 %B60,RUN_CCWR,Spindle run request CCW
@@ -215,6 +215,48 @@ _FILE-symbols.csv
 %I49,%I49,
 %I50,%I50,
 %I51,%I51,
+%I52,%I52,
+%I53,%I53,
+%I54,%I54,
+%I55,%I55,
+%I56,%I56,
+%I57,%I57,
+%I58,%I58,
+%I59,%I59,
+%I60,%I60,
+%I61,%I61,
+%I62,%I62,
+%I63,%I63,
+%I64,%I64,
+%I65,%I65,
+%I66,%I66,
+%I67,%I67,
+%I68,%I68,
+%I69,%I69,
+%Q21,%Q21,
+%Q22,%Q22,
+%Q23,%Q23,
+%Q24,%Q24,
+%Q25,%Q25,
+%Q26,%Q26,
+%Q27,%Q27,
+%Q28,%Q28,
+%Q29,%Q29,
+%Q30,%Q30,
+%Q31,%Q31,
+%Q32,%Q32,
+%Q33,%Q33,
+%Q34,%Q34,
+%Q35,%Q35,
+%Q36,%Q36,
+%Q37,%Q37,
+%Q38,%Q38,
+%Q39,%Q39,
+%Q40,%Q40,
+%Q41,%Q41,
+%Q42,%Q42,
+%Q43,%Q43,
+%Q44,%Q44,
 _/FILE-symbols.csv
 _FILE-modbusioconf.csv
 #VER=1.0
@@ -842,7 +884,7 @@ _FILE-timers_iec.csv
 2,5,2
 2,3,1
 2,2,0
-1,6,1
+1,3,1
 2,3,0
 _/FILE-timers_iec.csv
 _FILE-counters.csv
