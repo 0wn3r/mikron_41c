@@ -1,0 +1,1196 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<interface>
+  <requires lib="gtk+" version="3.0" />
+  <requires lib="gladevcp" version="0.0" />
+  <object class="GtkWindow" id="window1">
+    <property name="can-focus">False</property>
+    <child>
+      <object class="GtkBox" id="box_main">
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="spacing">8</property>
+        <property name="border-width">6</property>
+        <property name="homogeneous">True</property>
+        <child>
+          <object class="GtkBox" id="col0">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="orientation">vertical</property>
+            <property name="spacing">8</property>
+            <child>
+              <object class="GtkFrame" id="frm_0_0">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label-xalign">0.05</property>
+                <child>
+                  <object class="GtkGrid" id="grid_0_0">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="border-width">4</property>
+                    <property name="row-spacing">3</property>
+                    <property name="column-spacing">6</property>
+                    <child>
+                      <object class="HAL_LED" id="led-button-estop">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-button-estop">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E0 Кнопка аварійної зупинки</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-axis-estop">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-axis-estop">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E1 Кінцеві вимикачі осей</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-estop-out">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-estop-out">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">ЧПК: аварійний ланцюг дозволено</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-machine-is-on">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-machine-is-on">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Машина увімкнена</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-servo-ready">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-servo-ready">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E25 Приводи подач готові</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-feed-contactor-ready">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-feed-contactor-ready">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E9 Контактор подач</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-machine-is-enabled">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-machine-is-enabled">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Рух дозволено</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                  </object>
+                </child>
+                <child type="label">
+                  <object class="GtkLabel" id="lbl_frm_0_0">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="label">&lt;b&gt;Аварійна зупинка / готовність&lt;/b&gt;</property>
+                    <property name="use-markup">True</property>
+                  </object>
+                </child>
+              </object>
+              <packing>
+                <property name="expand">False</property>
+                <property name="fill">True</property>
+                <property name="position">0</property>
+              </packing>
+            </child>
+            <child>
+              <object class="GtkFrame" id="frm_0_1">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label-xalign">0.05</property>
+                <child>
+                  <object class="GtkGrid" id="grid_0_1">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="border-width">4</property>
+                    <property name="row-spacing">3</property>
+                    <property name="column-spacing">6</property>
+                    <child>
+                      <object class="HAL_LED" id="led-hydraulic-monitoring">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-hydraulic-monitoring">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E5 Гідравліка несправна</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-temperature-monitoring">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-temperature-monitoring">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E15 Перегрів</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-feed-drive-current-limit">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-feed-drive-current-limit">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E24 Ліміт струму приводу (I²t)</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-safety-door-monitoring">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-safety-door-monitoring">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E7 Захисні двері відчинено</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-gearbox-timeout">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gearbox-timeout">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Коробка передач: тайм-аут</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-spindle-at-speed-timeout">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-spindle-at-speed-timeout">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Шпиндель не досяг швидкості</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-vfd-fault">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-vfd-fault">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Аварія частотного перетворювача</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-lube-warning">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">yellow</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">7</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-lube-warning">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Змащення: немає тиску</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">7</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-lube-fault">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">red</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">8</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-lube-fault">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Змащення несправне</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">8</property>
+                      </packing>
+                    </child>
+                  </object>
+                </child>
+                <child type="label">
+                  <object class="GtkLabel" id="lbl_frm_0_1">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="label">&lt;b&gt;Помилки&lt;/b&gt;</property>
+                    <property name="use-markup">True</property>
+                  </object>
+                </child>
+              </object>
+              <packing>
+                <property name="expand">False</property>
+                <property name="fill">True</property>
+                <property name="position">1</property>
+              </packing>
+            </child>
+          </object>
+          <packing>
+            <property name="expand">True</property>
+            <property name="fill">True</property>
+            <property name="position">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkBox" id="col1">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="orientation">vertical</property>
+            <property name="spacing">8</property>
+            <child>
+              <object class="GtkFrame" id="frm_1_0">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label-xalign">0.05</property>
+                <child>
+                  <object class="GtkGrid" id="grid_1_0">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="border-width">4</property>
+                    <property name="row-spacing">3</property>
+                    <property name="column-spacing">6</property>
+                    <child>
+                      <object class="HAL_LED" id="led-home-x">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">yellow</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-home-x">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E27 Датчик нуля X</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-home-y">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">yellow</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-home-y">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E28 Датчик нуля Y</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-home-z">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">yellow</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-home-z">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E29 Датчик нуля Z</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-x-is-homed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-x-is-homed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">X в нулі (homed)</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-y-is-homed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-y-is-homed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Y в нулі (homed)</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-z-is-homed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-z-is-homed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Z в нулі (homed)</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-x-enable">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-x-enable">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Приводи осей увімкнено (ENA)</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                  </object>
+                </child>
+                <child type="label">
+                  <object class="GtkLabel" id="lbl_frm_1_0">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="label">&lt;b&gt;Осі&lt;/b&gt;</property>
+                    <property name="use-markup">True</property>
+                  </object>
+                </child>
+              </object>
+              <packing>
+                <property name="expand">False</property>
+                <property name="fill">True</property>
+                <property name="position">0</property>
+              </packing>
+            </child>
+            <child>
+              <object class="GtkFrame" id="frm_1_1">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label-xalign">0.05</property>
+                <child>
+                  <object class="GtkGrid" id="grid_1_1">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="border-width">4</property>
+                    <property name="row-spacing">3</property>
+                    <property name="column-spacing">6</property>
+                    <child>
+                      <object class="HAL_LED" id="led-lubrication-sensor">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-lubrication-sensor">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E4 Тиск змащення</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-lube-pump">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-lube-pump">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">A1 Насос змащення</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                  </object>
+                </child>
+                <child type="label">
+                  <object class="GtkLabel" id="lbl_frm_1_1">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="label">&lt;b&gt;Змащення&lt;/b&gt;</property>
+                    <property name="use-markup">True</property>
+                  </object>
+                </child>
+              </object>
+              <packing>
+                <property name="expand">False</property>
+                <property name="fill">True</property>
+                <property name="position">1</property>
+              </packing>
+            </child>
+          </object>
+          <packing>
+            <property name="expand">True</property>
+            <property name="fill">True</property>
+            <property name="position">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkBox" id="col2">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="orientation">vertical</property>
+            <property name="spacing">8</property>
+            <child>
+              <object class="GtkFrame" id="frm_2_0">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label-xalign">0.05</property>
+                <child>
+                  <object class="GtkGrid" id="grid_2_0">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="border-width">4</property>
+                    <property name="row-spacing">3</property>
+                    <property name="column-spacing">6</property>
+                    <child>
+                      <object class="HAL_LED" id="led-spindle-cw">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-spindle-cw">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">A7 Шпиндель за годинниковою</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-spindle-ccw">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-spindle-ccw">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">A6 Шпиндель проти годинникової</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-spindle-speed-range-first">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-spindle-speed-range-first">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">A4 Діапазон 1 (Δ)</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-spindle-speed-range-second">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-spindle-speed-range-second">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">A5 Діапазон 2 (YY)</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-speed-monitoring">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-speed-monitoring">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E16 Шпиндель обертається</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-vfd-at-freq">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-vfd-at-freq">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">ПЧ: частоту досягнуто</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-spindle-at-speed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-spindle-at-speed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Шпиндель на швидкості</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-spindle-not-at-speed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">yellow</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">7</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-spindle-not-at-speed">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Подачу заблоковано (не на швидкості)</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">7</property>
+                      </packing>
+                    </child>
+                  </object>
+                </child>
+                <child type="label">
+                  <object class="GtkLabel" id="lbl_frm_2_0">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="label">&lt;b&gt;Шпиндель&lt;/b&gt;</property>
+                    <property name="use-markup">True</property>
+                  </object>
+                </child>
+              </object>
+              <packing>
+                <property name="expand">False</property>
+                <property name="fill">True</property>
+                <property name="position">0</property>
+              </packing>
+            </child>
+            <child>
+              <object class="GtkFrame" id="frm_2_1">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label-xalign">0.05</property>
+                <child>
+                  <object class="GtkGrid" id="grid_2_1">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="border-width">4</property>
+                    <property name="row-spacing">3</property>
+                    <property name="column-spacing">6</property>
+                    <child>
+                      <object class="HAL_LED" id="led-gear-ok">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gear-ok">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Передачу встановлено</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">0</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-gear-changing">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">yellow</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gear-changing">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">Перемикання передачі</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">1</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-gearshift-block-1-up">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gearshift-block-1-up">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E17 Блок I вгору</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">2</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-gearshift-block-1-down">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gearshift-block-1-down">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E18 Блок I вниз</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">3</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-gearshift-block-2-up">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gearshift-block-2-up">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E19 Блок II вгору</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">4</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-gearshift-block-2-down">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gearshift-block-2-down">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E20 Блок II вниз</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">5</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-gearshift-block-3-up">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gearshift-block-3-up">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E21 Блок III вгору</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">6</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-gearshift-block-3-down">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">green</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">7</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gearshift-block-3-down">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E22 Блок III вниз</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">7</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="HAL_LED" id="led-gearshift-current-measurement">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="on_color">yellow</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">0</property>
+                        <property name="top-attach">8</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <object class="GtkLabel" id="lbl-gearshift-current-measurement">
+                        <property name="visible">True</property>
+                        <property name="can-focus">False</property>
+                        <property name="label">E23 Струм моторів коробки</property>
+                        <property name="xalign">0</property>
+                      </object>
+                      <packing>
+                        <property name="left-attach">1</property>
+                        <property name="top-attach">8</property>
+                      </packing>
+                    </child>
+                  </object>
+                </child>
+                <child type="label">
+                  <object class="GtkLabel" id="lbl_frm_2_1">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="label">&lt;b&gt;Коробка передач&lt;/b&gt;</property>
+                    <property name="use-markup">True</property>
+                  </object>
+                </child>
+              </object>
+              <packing>
+                <property name="expand">False</property>
+                <property name="fill">True</property>
+                <property name="position">1</property>
+              </packing>
+            </child>
+          </object>
+          <packing>
+            <property name="expand">True</property>
+            <property name="fill">True</property>
+            <property name="position">2</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>

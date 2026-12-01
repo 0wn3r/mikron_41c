@@ -1,0 +1,56 @@
+# Signal status tab (gmoccapy user tab, see [DISPLAY] EMBED_TAB in Mikron.ini)
+# every LED pin is status_tab.led-<signal>, connected to the existing signal of the same name
+
+# Аварійна зупинка / готовність
+net button-estop                   status_tab.led-button-estop
+net axis-estop                     status_tab.led-axis-estop
+net estop-out                      status_tab.led-estop-out
+net machine-is-on                  status_tab.led-machine-is-on
+net servo-ready                    status_tab.led-servo-ready
+net feed-contactor-ready           status_tab.led-feed-contactor-ready
+net machine-is-enabled             status_tab.led-machine-is-enabled
+
+# Помилки
+net hydraulic-monitoring           status_tab.led-hydraulic-monitoring
+net temperature-monitoring         status_tab.led-temperature-monitoring
+net feed-drive-current-limit       status_tab.led-feed-drive-current-limit
+net safety-door-monitoring         status_tab.led-safety-door-monitoring
+net gearbox-timeout                status_tab.led-gearbox-timeout
+net spindle-at-speed-timeout       status_tab.led-spindle-at-speed-timeout
+net vfd-fault                      status_tab.led-vfd-fault
+net lube-warning                   status_tab.led-lube-warning
+net lube-fault                     status_tab.led-lube-fault
+
+# Осі
+net home-x                         status_tab.led-home-x
+net home-y                         status_tab.led-home-y
+net home-z                         status_tab.led-home-z
+net x-is-homed                     status_tab.led-x-is-homed
+net y-is-homed                     status_tab.led-y-is-homed
+net z-is-homed                     status_tab.led-z-is-homed
+net x-enable                       status_tab.led-x-enable
+
+# Шпиндель
+net spindle-cw                     status_tab.led-spindle-cw
+net spindle-ccw                    status_tab.led-spindle-ccw
+net spindle-speed-range-first      status_tab.led-spindle-speed-range-first
+net spindle-speed-range-second     status_tab.led-spindle-speed-range-second
+net speed-monitoring               status_tab.led-speed-monitoring
+net vfd-at-freq                    status_tab.led-vfd-at-freq
+net spindle-at-speed               status_tab.led-spindle-at-speed
+net spindle-not-at-speed           status_tab.led-spindle-not-at-speed
+
+# Коробка передач
+net gear-ok                        status_tab.led-gear-ok
+net gear-changing                  status_tab.led-gear-changing
+net gearshift-block-1-up           status_tab.led-gearshift-block-1-up
+net gearshift-block-1-down         status_tab.led-gearshift-block-1-down
+net gearshift-block-2-up           status_tab.led-gearshift-block-2-up
+net gearshift-block-2-down         status_tab.led-gearshift-block-2-down
+net gearshift-block-3-up           status_tab.led-gearshift-block-3-up
+net gearshift-block-3-down         status_tab.led-gearshift-block-3-down
+net gearshift-current-measurement  status_tab.led-gearshift-current-measurement
+
+# Змащення
+net lubrication-sensor             status_tab.led-lubrication-sensor
+net lube-pump                      status_tab.led-lube-pump
